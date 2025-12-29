@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Mahmoud! 👋
+*Software Developer | Open Source Enthusiast | Lifelong Learner*
 
-<!--
-**MahmoudGhoraba/MahmoudGhoraba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I'm passionate about creating impactful software solutions, contributing to open-source, and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently exploring **AI and Blockchain**.
+- 💻 Experienced with Python, JavaScript, and DevOps tools.
+- 👨‍💻 Most recent project: [Arcana (HR-System](https://github.com/The-United-Legend-Tech-Group/Arcana).
+
+---
+
+## 🔧 Tech Stack
+- Languages: Python, JavaScript, Go
+- Frameworks: React, Django, Spring Boot
+- Tools: Git, Docker, Kubernetes, Jenkins
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MahmoudGhoraba&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudGhoraba&layout=compact&theme=radical)
+
+---
+
+## 🌍 Let's Connect
+[LinkedIn](https://www.linkedin.com/in/MahmoudGhoraba/) | [Twitter](https://twitter.com/Mahmoud) | [Personal Website](https://mahmoudghoraba.dev)
